@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "DiscounTrap",
+  "version": "1.0.0",
+  "description": "Проверка двух цен в карточках Ozon для локального бота DiscounTrap.",
+  "minimum_chrome_version": "120",
+  "permissions": ["alarms", "scripting"],
+  "host_permissions": ["https://ozon.ru/*", "https://www.ozon.ru/*"],
+  "background": {"service_worker": "worker.js"},
+  "action": {"default_title": "DiscounTrap — подключить к программе"}
+}
